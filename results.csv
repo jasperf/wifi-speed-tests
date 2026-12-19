@@ -1,0 +1,5 @@
+date,network,band,channel,width_mhz,standard,signal_dbm,noise_dbm,link_rate_mbps,down_mbps,up_mbps,idle_latency_ms,down_responsiveness_ms,up_responsiveness_ms
+2026-12-19,Network A 2.4G,2.4GHz,10,20,802.11n,-48,-83,52,23.1,41.1,65.1,407,408
+2026-12-19,Network B 2.4G,2.4GHz,9,20,802.11ax,-59,-92,154,22.3,32.4,133.1,373,405
+2026-12-19,Network B 5G,5GHz,44,80,802.11ax,-74,-95,216,90.4,132.6,89.0,220,297
+2026-12-19,Network A 5G,5GHz,153,80,802.11ac,-62,-95,866,215.0,68.9,63.2,108,250
