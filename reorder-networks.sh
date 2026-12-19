@@ -21,7 +21,6 @@ networksetup -listpreferredwirelessnetworks "$iface"
 for n in "$@"; do
   networksetup -removepreferredwirelessnetwork "$iface" "$n"
 done
-for n in $(printf '%s\n' "$@" | sed '1!G;h;$!d' | tr ' ' '_'); do :; done
 i=$#
 while [ "$i" -ge 1 ]; do
   eval "n=\${$i}"
