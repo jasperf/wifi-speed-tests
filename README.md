@@ -29,3 +29,9 @@ Location Services permission.
 
 Nearby networks at time of test (strongest first, dBm / band / channel): -50 2.4G ch10,
 -56 5G ch153, -58 2.4G ch9, -69 2.4G ch5, -73 2.4G ch9, -73 5G ch44, then weaker.
+
+## Preferred network order
+
+`reorder-networks.sh` is the `networksetup` remove-and-re-add approach used to reorder the
+preferred networks. It did not work reliably: the list came out alphabetical. Drag the entries
+in System Settings > Wi-Fi > Advanced instead; see the caveats in the script header.
